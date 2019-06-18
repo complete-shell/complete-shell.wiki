@@ -4,7 +4,7 @@ You can enable it with: `complete-shell config use_fzf true`.
 
 The `use_fzf` option is true by default if you set `modern_settings` to `true`.
 
-The `use_fzf` option requires that the `fzf` program is installed.
+**The `use_fzf` option requires that the `fzf` program is installed.**
 
 ### Quick fzf Installation
 ```
