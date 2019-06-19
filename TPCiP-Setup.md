@@ -43,11 +43,18 @@ cs <tab>
 Install completion for the `prove` command:
 ```
 cs install prove
+cs list
 prove --<tab>
 ```
 
 Install completion for all the Perl related commands:
 ```
+cs search @perl
 cs install @perl
 cs list
+```
+
+Try `cpanm` completion:
+```
+cpanm <tab>
 ```
