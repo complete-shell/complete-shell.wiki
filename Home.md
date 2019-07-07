@@ -4,3 +4,4 @@ Welcome to the complete-shell wiki!
 * [[MacOS Bash Setup]]
 * [[fzf Setup]]
 * [[TPCiP Setup]]
+* [[Using Third Party compdefs]]
